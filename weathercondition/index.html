@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast Ultra | Weather Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="main-body">
+    <div class="glass-wrapper">
+        <header class="search-container">
+            <input type="text" id="city-input" placeholder="Şehir keşfet..." spellcheck="false">
+            <button id="search-btn">Sorgula</button>
+        </header>
+
+        <main class="weather-display">
+            <div class="glow"></div>
+            <div class="main-content">
+                <div class="icon-box">
+                    <img src="https://openweathermap.org/img/wn/01d@4x.png" id="w-icon" alt="Hava Durumu">
+                </div>
+                <h1 id="temp">--°C</h1>
+                <h2 id="city-name">SkyCast</h2>
+                <p id="description">Hava Durumu Yolculuğu</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="label">NEM</span>
+                    <span class="value" id="humidity">--%</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">RÜZGAR</span>
+                    <span class="value" id="wind">-- km/h</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
